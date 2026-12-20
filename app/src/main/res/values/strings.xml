@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hand Gesture Control</string>
+    <string name="a11y_label">Hand Gesture Control</string>
+    <string name="a11y_desc">Lets Hand Gesture Control perform swipes, pinch zoom, back, home, recent apps and screen lock for you when it sees your hand gestures through the front camera. It does not read your screen.</string>
+</resources>
